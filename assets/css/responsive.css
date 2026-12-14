@@ -1,0 +1,63 @@
+@media (min-width: 576px) {
+    #menu .menu-container .menu-item .menu-img {
+        width: 84px;
+        height: 84px;
+        flex-basis: 84px;
+    }
+}
+
+@media (min-width: 768px) {
+    .section-space {
+        padding-top: 4.5rem;
+        padding-bottom: 4.5rem;
+    }
+
+    .page-heading {
+        padding: 4rem 0;
+    }
+
+    #inicio .carousel .hero-image {
+        max-height: 450px;
+    }
+
+    #inicio .carousel {
+        padding: 1rem 2rem 2.8rem;
+    }
+
+    #ubicacion .mapa-beli {
+        height: 510px;
+    }
+}
+
+@media (min-width: 992px) {
+    #menu .menu-toolbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    #menu .menu-container .menu-item {
+        padding-top: .6rem;
+        padding-bottom: .6rem;
+    }
+
+    #menu .menu-container .menu-item .menu-content h2 {
+        font-size: 1.06rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    #header .navbar .nav-link {
+        padding: .65rem .6rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}

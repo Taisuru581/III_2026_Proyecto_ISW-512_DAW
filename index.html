@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>
+            Inicio | Fresas BeLi
+        </title>
+        <meta content="Fresas BeLi, postres y fresas con crema en San Pedro de Poás, Alajuela." name="description"/>
+        <link href="assets/imagenes/Fresas Beli Logo Original.png" rel="icon"/>
+        <link href="assets/vendor/bootstrap.min.css" rel="stylesheet"/>
+        <link href="assets/css/style.css" rel="stylesheet"/>
+        <link href="assets/css/home.css" rel="stylesheet"/>
+        <link href="assets/css/responsive.css" rel="stylesheet"/>
+        <script defer="" src="assets/vendor/jquery.min.js">
+        </script>
+        <script defer="" src="assets/vendor/bootstrap.bundle.min.js">
+        </script>
+        <script defer="" src="assets/js/config.js">
+        </script>
+        <script defer="" src="assets/js/dom.js">
+        </script>
+        <script defer="" src="assets/js/callAPIBeli.js">
+        </script>
+        <script defer="" src="assets/js/home.js">
+        </script>
+        <script defer="" src="assets/js/multimedia.js">
+        </script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">
+            Ir al contenido
+        </a>
+        <header class="header_section sticky-top" id="header">
+            <div class="topbar">
+                <div class="container d-flex flex-wrap justify-content-between gap-1">
+                    <span>
+                        San Pedro de Poás, Alajuela
+                    </span>
+                    <a href="tel:+50650080710">
+                        +506 5008-0710
+                    </a>
+                </div>
+            </div>
+            <nav aria-label="Navegación principal" class="navbar navbar-expand-xl">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img alt="Logo Fresas BeLi" src="assets/imagenes/Fresas Beli Logo Original.png"/>
+                        <span>
+                            Fresas
+                            <strong>
+                                BeLi
+                            </strong>
+                        </span>
+                    </a>
+                    <button aria-controls="navbarBeli" aria-expanded="false" aria-label="Abrir menú" class="navbar-toggler" data-bs-target="#navbarBeli" data-bs-toggle="collapse" type="button">
+                        <span class="navbar-toggler-icon">
+                        </span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarBeli">
+                        <ul class="navbar-nav ms-auto align-items-xl-center">
+                            <li class="nav-item">
+                                <a aria-current="page" class="nav-link active" href="index.html">
+                                    Inicio
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="nosotros.html">
+                                    Nosotros
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="menu.html">
+                                    Menú
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="eventos.html">
+                                    Eventos
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="galeria.html">
+                                    Galería
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contacto.html">
+                                    Contacto
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="ubicacion.html">
+                                    Ubicación
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <button aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" type="button">
+                                    Más
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="index.html#destacados">
+                                            Destacados
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="index.html#servicios">
+                                            Servicios
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="acerca.html">
+                                            Acerca del sitio
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="autor.html">
+                                            Autor
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <a class="btn btn-beli ms-xl-3" href="https://wa.me/50650080710" rel="noopener" target="_blank">
+                            Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main id="main">
+            <section class="banner_section" id="inicio">
+                <div class="container">
+                    <div aria-label="Descubre Fresas BeLi" class="carousel slide" id="carouselBeli">
+                        <div class="carousel-indicators" id="carouselIndicadores">
+                        </div>
+                        <div class="carousel-inner" id="carouselContenido">
+                            <div class="carousel-item active">
+                                <div class="hero-fallback">
+                                    <p class="eyebrow">
+                                        Hecho con amor en Poás
+                                    </p>
+                                    <h1>
+                                        Tu antojo, a tu manera.
+                                    </h1>
+                                    <p>
+                                        Descubre nuestros postres.
+                                    </p>
+                                    <a class="btn btn-beli" href="menu.html">
+                                        Ver menú
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <button aria-label="Anterior" class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#carouselBeli" type="button">
+                            <span aria-hidden="true" class="carousel-control-prev-icon">
+                            </span>
+                        </button>
+                        <button aria-label="Siguiente" class="carousel-control-next" data-bs-slide="next" data-bs-target="#carouselBeli" type="button">
+                            <span aria-hidden="true" class="carousel-control-next-icon">
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <section class="about_section section-space" id="historia">
+                <div class="container">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-5">
+                            <img alt="Fresas BeLi en Poás" class="about-img" src="assets/imagenes/galeria/imagen1.jpg"/>
+                        </div>
+                        <div class="col-md-7">
+                            <p class="eyebrow">
+                                Nuestra historia
+                            </p>
+                            <h2>
+                                Un recuerdo de infancia que pedía más color.
+                            </h2>
+                            <p>
+                                De la ilusión de crear postres distintos nació Fresas BeLi en San Pedro de Poás. Frescura, creatividad y ese toque personal que hace único tu antojo.
+                            </p>
+                            <a class="btn btn-outline-beli" href="nosotros.html">
+                                Conoce nuestra historia
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="cream_section section-space soft-bg" id="destacados">
+                <div class="container">
+                    <p class="eyebrow">
+                        Favoritos BeLi
+                    </p>
+                    <h2>
+                        Delicias para compartir
+                    </h2>
+                    <div aria-live="polite" class="row g-4 mt-2" id="productosDestacados">
+                        <p>
+                            Cargando productos…
+                        </p>
+                    </div>
+                    <a class="btn btn-beli mt-4" href="menu.html">
+                        Ver todos los productos
+                    </a>
+                </div>
+            </section>
+            <section class="services_section section-space" id="servicios">
+                <div class="container">
+                    <p class="eyebrow">
+                        Nuestros servicios
+                    </p>
+                    <h2>
+                        Tu momento dulce, donde quieras
+                    </h2>
+                    <div aria-live="polite" class="row g-3 mt-2" id="serviciosLista">
+                        <p>
+                            Cargando servicios…
+                        </p>
+                    </div>
+                </div>
+            </section>
+            <section id="articulos" class="section-space soft-bg">
+                <div class="container">
+                    <p class="eyebrow">Curiosidades y bienestar</p>
+                    <h2>Pequeños momentos que saben a felicidad</h2>
+                    <p class="muted">Descubre cómo disfrutar un postre y compartir buenos momentos puede formar parte de una vida equilibrada.</p>
+                    <div class="row g-4 mt-2">
+                        <div class="col-12 col-md-6">
+                            <article class="articulo-beli">
+                                <img src="assets/imagenes/menu/05-beli-split.jpg" alt="Beli Split con helado, banano y chocolate" loading="lazy">
+                                <div class="articulo-contenido">
+                                    <p class="eyebrow">Emociones positivas</p>
+                                    <h3>¿Por qué un helado puede alegrarnos el día?</h3>
+                                    <p>El sabor, la textura y la frescura de un helado pueden convertir una pausa cotidiana en una experiencia agradable. Un estudio de 2013 con estudiantes universitarios encontró que disfrutar un helado se relacionó con un aumento momentáneo de emociones positivas.</p>
+                                    <p>En Fresas BeLi te invitamos a saborear cada cucharada con calma y moderación. El helado puede ser un pequeño placer, aunque no es un tratamiento para el estrés ni garantiza una mejora duradera del ánimo.</p>
+                                    <p class="articulo-fuente">Fuente: <a href="https://link.springer.com/article/10.1186/2211-1522-3-6" target="_blank" rel="noopener">Psychology of Well-Being (2013)</a>. Estudio financiado por Unilever.</p>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <article class="articulo-beli">
+                                <img src="assets/imagenes/galeria/imagen2.jpg" alt="Mesas y espacio interior de Fresas BeLi para compartir" loading="lazy">
+                                <div class="articulo-contenido">
+                                    <p class="eyebrow">Conexión social</p>
+                                    <h3>Compartir un helado: más que un postre</h3>
+                                    <p>Una salida por un helado es una oportunidad para conversar, celebrar y crear recuerdos con familiares o amigos. A veces, lo más especial no es el postre, sino la compañía con la que lo disfrutamos.</p>
+                                    <p>El World Happiness Report 2025 encontró que compartir comidas se asocia con mayor satisfacción con la vida y más emociones positivas. No se trata de un efecto exclusivo del helado: el valor también está en la conexión con otras personas.</p>
+                                    <p class="articulo-fuente">Fuente: <a href="https://www.worldhappiness.report/ed/2025/sharing-meals-with-others-how-sharing-meals-supports-happiness-and-social-connections/" target="_blank" rel="noopener">World Happiness Report (2025)</a>.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section-space news-section">
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <p class="eyebrow">
+                                Temas de interés
+                            </p>
+                            <h2>
+                                Celebraciones con sabor a BeLi
+                            </h2>
+                            <p>
+                                Planea una actividad familiar, cumpleaños o reunión con nuestro catering.
+                            </p>
+                            <a class="btn btn-beli" href="eventos.html">
+                                Calcula tu evento
+                            </a>
+                        </div>
+                        <div class="col-md-6">
+                            <h2 class="h4">
+                                Síguenos y comparte
+                            </h2>
+                            <p>
+                                Conoce nuestras novedades, ideas y productos en las redes del negocio.
+                            </p>
+                            <div class="social-links">
+                                <a href="https://www.facebook.com/profile.php?id=61586962075103" rel="noopener" target="_blank">
+                                    Facebook
+                                </a>
+                                <a href="https://www.instagram.com/fresas.beli/" rel="noopener" target="_blank">
+                                    Instagram
+                                </a>
+                                <a href="https://wa.me/50650080710" rel="noopener" target="_blank">
+                                    WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            </main>
+        <nav aria-label="Páginas anterior y siguiente" class="container page-links">
+            <a href="autor.html">
+                ← Autor
+            </a>
+            <a href="index.html">
+                Inicio
+            </a>
+            <a href="nosotros.html">
+                Nosotros →
+            </a>
+        </nav>
+        <footer class="copyright_section" id="footer">
+            <div class="container py-5">
+                <div class="row g-4">
+                    <div class="col-md-5">
+                        <a class="footer-brand" href="index.html">
+                            <img alt="Logo Fresas BeLi" src="assets/imagenes/Fresas Beli Logo Original.png"/>
+                            Fresas BeLi
+                        </a>
+                        <p class="mt-3">
+                            Un recuerdo dulce en cada visita. Poás Centro, Alajuela, Costa Rica.
+                        </p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/profile.php?id=61586962075103" rel="noopener" target="_blank">
+                                Facebook
+                            </a>
+                            <a href="https://www.instagram.com/fresas.beli/" rel="noopener" target="_blank">
+                                Instagram
+                            </a>
+                            <a href="https://wa.me/50650080710" rel="noopener" target="_blank">
+                                WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <h2>
+                            Explora
+                        </h2>
+                        <ul class="footer-links">
+                            <li>
+                                <a href="index.html">
+                                    Inicio
+                                </a>
+                            </li>
+                            <li>
+                                <a href="nosotros.html">
+                                    Nosotros
+                                </a>
+                            </li>
+                            <li>
+                                <a href="menu.html">
+                                    Menú
+                                </a>
+                            </li>
+                            <li>
+                                <a href="eventos.html">
+                                    Eventos
+                                </a>
+                            </li>
+                            <li>
+                                <a href="galeria.html">
+                                    Galería
+                                </a>
+                            </li>
+                            <li>
+                                <a href="contacto.html">
+                                    Contacto
+                                </a>
+                            </li>
+                            <li>
+                                <a href="ubicacion.html">
+                                    Ubicación
+                                </a>
+                            </li>
+                            <li>
+                                <a href="acerca.html">
+                                    Acerca del sitio
+                                </a>
+                            </li>
+                            <li>
+                                <a href="autor.html">
+                                    Autor
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h2>
+                            Visítanos
+                        </h2>
+                        <p>
+                            Lunes a sábado: 10:30 a. m. – 7:30 p. m.
+                            <br/>
+                            Domingos: 11:30 a. m. – 6:30 p. m.
+                        </p>
+                        <p>
+                            <a href="mailto:fresasbelipoas@gmail.com">
+                                fresasbelipoas@gmail.com
+                            </a>
+                            <br/>
+                            <a href="tel:+50650080710">
+                                (506) 5008-0710
+                            </a>
+                        </p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    © Fresas BeLi · Proyecto académico ISW-512. Diseño adaptado de
+                    <a href="https://themewagon.com/themes/romyk/">
+                        Romyk
+                    </a>
+                    y
+                    <a href="https://bootstrapmade.com/restaurantly-restaurant-template/">
+                        Restaurantly
+                    </a>
+                    .
+                </div>
+            </div>
+            <div class="reproductor-musica">
+                <span class="titulo-musica">Música ambiental</span>
+                <audio id="musicaAmbiente" aria-label="Música ambiental" src="assets/audio/ambiente.mp3" controls loop preload="metadata"></audio>
+                <p id="estadoMusica" aria-live="polite"></p>
+            </div>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,21 @@
+#contacto .info-card a {
+    overflow-wrap: anywhere;
+}
+
+#contacto #formEmpleo fieldset {
+    padding-top: .5rem;
+}
+
+#contacto #formEmpleo #montoIngreso {
+    color: var(--beli-dark);
+    font-weight: 750;
+}
+
+#contacto #formEmpleo .form-check {
+    cursor: pointer;
+}
+
+#contacto #formEmpleo #mensajeEmpleo {
+    color: var(--beli-dark);
+    font-weight: 600;
+}

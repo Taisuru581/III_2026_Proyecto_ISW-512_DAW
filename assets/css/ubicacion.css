@@ -1,0 +1,7 @@
+#ubicacion .mapa-beli {
+    width: 100%;
+    height: 390px;
+    border: 1px solid var(--line);
+    border-radius: .9rem;
+    background: var(--pink);
+}

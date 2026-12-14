@@ -1,0 +1,25 @@
+{
+    "servicios": [
+        {
+            "titulo": "Visítanos",
+            "descripcion": "Postres preparados a tu gusto, con más de 16 opciones de toppings.",
+            "icono": "01",
+            "enlace": "menu.html",
+            "texto": "Explorar menú"
+        },
+        {
+            "titulo": "Servicio express",
+            "descripcion": "Disfruta tus antojos en Poás centro y alrededores. Consulta disponibilidad por WhatsApp.",
+            "icono": "02",
+            "enlace": "https://wa.me/50650080710",
+            "texto": "Consultar express"
+        },
+        {
+            "titulo": "Catering para eventos",
+            "descripcion": "Comparte tus postres favoritos con tus invitados. Calcula una propuesta para tu grupo.",
+            "icono": "03",
+            "enlace": "eventos.html",
+            "texto": "Cotizar evento"
+        }
+    ]
+}

@@ -1,0 +1,109 @@
+{
+    "platillos": [
+        {
+            "clasificacion": "fresas",
+            "imagen": "assets/imagenes/menu/01-fresas-con-crema.jpg",
+            "nombre": "Fresas con crema",
+            "precio": 1000,
+            "ingredientes": "Fresas, crema, galleta triturada"
+        },
+        {
+            "clasificacion": "fresas",
+            "imagen": "assets/imagenes/menu/02-fresas-chocolate-y-mani.jpg",
+            "nombre": "Fresas con chocolate y maní",
+            "precio": 3000,
+            "ingredientes": "Fresas, crema, chocolate, maní, chispas de chocolate"
+        },
+        {
+            "clasificacion": "milkshakes",
+            "imagen": "assets/imagenes/menu/03-milkshake-oreo-vaso.jpg",
+            "nombre": "Milkshake Oreo en vaso",
+            "precio": 2450,
+            "ingredientes": "Helado, leche, galletas Oreo, chocolate, crema batida"
+        },
+        {
+            "clasificacion": "fresas",
+            "imagen": "assets/imagenes/menu/04-fresas-helado-y-barquillos.jpg",
+            "nombre": "Fresas con helado y barquillos",
+            "precio": 3500,
+            "ingredientes": "Fresas, crema, helado, barquillos, paleta, malvaviscos, sirope"
+        },
+        {
+            "clasificacion": "postres",
+            "imagen": "assets/imagenes/menu/05-beli-split.jpg",
+            "nombre": "Beli Split",
+            "precio": 3000,
+            "ingredientes": "Banano, helado, chocolate, chispas de colores, barquillos"
+        },
+        {
+            "clasificacion": "postres",
+            "imagen": "assets/imagenes/menu/06-postre-con-cono.jpg",
+            "nombre": "Postre con cono",
+            "precio": 2500,
+            "ingredientes": "Helado, sirope de fresa, cono, malvaviscos, chispas de chocolate"
+        },
+        {
+            "clasificacion": "fresas",
+            "imagen": "assets/imagenes/menu/07-fresas-malvaviscos-helado-rosa.jpg",
+            "nombre": "Fresas con malvaviscos y helado rosa",
+            "precio": 2500,
+            "ingredientes": "Fresas, crema, helado de fresa, malvaviscos, chocolate"
+        },
+        {
+            "clasificacion": "fresas",
+            "imagen": "assets/imagenes/menu/08-fresas-malvaviscos.jpg",
+            "nombre": "Fresas con malvaviscos",
+            "precio": 2000,
+            "ingredientes": "Fresas, crema, malvaviscos, chocolate"
+        },
+        {
+            "clasificacion": "granizados",
+            "imagen": "assets/imagenes/menu/09-granizado-azul.jpg",
+            "nombre": "Granizado azul",
+            "precio": 1800,
+            "ingredientes": "Hielo raspado, sirope azul, leche condensada"
+        },
+        {
+            "clasificacion": "postres",
+            "imagen": "assets/imagenes/menu/10-crepa-con-helado.jpg",
+            "nombre": "Crepa con helado",
+            "precio": 2450,
+            "ingredientes": "Crepa, banano, helado, chocolate, galleta triturada"
+        },
+        {
+            "clasificacion": "milkshakes",
+            "imagen": "assets/imagenes/menu/11-milkshake-oreo-copa.jpg",
+            "nombre": "Milkshake Oreo en copa",
+            "precio": 2450,
+            "ingredientes": "Helado, leche, galletas Oreo, chocolate, crema batida"
+        },
+        {
+            "clasificacion": "fresas",
+            "imagen": "assets/imagenes/menu/12-volcan-beli.jpg",
+            "nombre": "Volcán Beli",
+            "precio": 3500,
+            "ingredientes": "Fresas, crema, paleta de helado, malvaviscos, chispas de colores, chocolate"
+        },
+        {
+            "clasificacion": "fresas",
+            "imagen": "assets/imagenes/menu/13-fresas-minisandwich.jpg",
+            "nombre": "Fresas MiniSándwich",
+            "precio": 3000,
+            "ingredientes": "Fresas, crema, minisándwiches de helado, chocolate, galleta triturada"
+        },
+        {
+            "clasificacion": "fresas",
+            "imagen": "assets/imagenes/menu/14-fresas-con-dona.jpg",
+            "nombre": "Fresas con dona",
+            "precio": 3000,
+            "ingredientes": "Fresas, crema, dona, chocolate, galleta Oreo, chispas de chocolate"
+        },
+        {
+            "clasificacion": "fresas",
+            "imagen": "assets/imagenes/menu/15-fresas-con-queque-chocolate.jpg",
+            "nombre": "Fresas con queque de chocolate",
+            "precio": 3500,
+            "ingredientes": "Fresas, crema, queque cubierto de chocolate, chispas de chocolate"
+        }
+    ]
+}

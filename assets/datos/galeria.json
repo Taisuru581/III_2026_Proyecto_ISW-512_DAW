@@ -1,0 +1,28 @@
+{
+    "imagenes": [
+        {
+            "imagen": "assets/imagenes/galeria/imagen1.jpg",
+            "titulo": "Un rincón dulce en Poás"
+        },
+        {
+            "imagen": "assets/imagenes/galeria/imagen2.jpg",
+            "titulo": "Un espacio para compartir"
+        },
+        {
+            "imagen": "assets/imagenes/galeria/imagen3.jpg",
+            "titulo": "Tu antojo hasta la puerta"
+        },
+        {
+            "imagen": "assets/imagenes/galeria/imagen4.jpg",
+            "titulo": "La frescura que nos inspira"
+        },
+        {
+            "imagen": "assets/imagenes/galeria/imagen5.jpg",
+            "titulo": "Nuestro pequeño mundo de color"
+        },
+        {
+            "imagen": "assets/imagenes/galeria/imagen6.jpg",
+            "titulo": "¡Un antojo de miedo!"
+        }
+    ]
+}
