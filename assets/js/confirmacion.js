@@ -1,5 +1,3 @@
-alert("Confirmacion.js está funcionando");
-
 const parametros = new URLSearchParams(window.location.search);
 
 if (parametros.get("solicitud") === "enviada") {
