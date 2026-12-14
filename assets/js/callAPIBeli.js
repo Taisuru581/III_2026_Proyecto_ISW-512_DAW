@@ -100,9 +100,12 @@ function CargaMenu(tipo) {
         cantidad + " producto(s)";
 }
 
+
 function callTipoCambio(tipo, moneda) {
 
     let host = "currency-conversion-and-exchange-rates.p.rapidapi.com";
+    let apiSymbolsKey = "41e3c2aa13mshd1e7fc74501dbefp17ab1fjsn126837791e16";
+    let apiConvertKey = "043023ed98msh42eca5c38c6a553p1bedcdjsn5916b67fa363";
     let estado = document.getElementById("estadoMoneda");
 
     switch (tipo) {
@@ -113,32 +116,25 @@ function callTipoCambio(tipo, moneda) {
             sessionStorage.setItem("tipoCambio", "1");
             document.getElementById("tipoCambio").value = "CRC";
 
-            obtenerConfiguracion().then(function (config) {
-
-                if (!config.rapidApiSymbolsKey) return;
-
-                $.ajax({
-                    url: "https://" + host + "/symbols",
-                    method: "GET",
-                    dataType: "json",
-                    timeout: 12000,
-                    headers: {
-                        "X-RapidAPI-Key": config.rapidApiSymbolsKey,
-                        "X-RapidAPI-Host": host
-                    },
-                    success: function (data) {
-                        OnSuccessTC(data, tipo, moneda);
-                    },
-                    error: function () {
-                        if (registrarMoneda(2, "") === "CRC" &&
-                            solicitudCambio === 0) {
-
-                            estado.textContent =
-                                "No se pudieron consultar los nombres de monedas. Se mantienen las opciones CRC y USD.";
-                        }
+            $.ajax({
+                url: "https://" + host + "/symbols",
+                method: "GET",
+                dataType: "json",
+                timeout: 12000,
+                headers: {
+                    "X-RapidAPI-Key": apiSymbolsKey,
+                    "X-RapidAPI-Host": host
+                },
+                success: function (data) {
+                    OnSuccessTC(data, tipo, moneda);
+                },
+                error: function () {
+                    if (registrarMoneda(2, "") === "CRC" &&
+                        solicitudCambio === 0) {
+                        estado.textContent =
+                            "No se pudieron consultar los nombres de monedas. Se mantienen las opciones CRC y USD.";
                     }
-                });
-
+                }
             });
 
             break;
@@ -151,7 +147,6 @@ function callTipoCambio(tipo, moneda) {
 
                 registrarMoneda(1, "CRC");
                 sessionStorage.setItem("tipoCambio", "1");
-
                 estado.textContent =
                     "Precios base en colones costarricenses.";
 
@@ -164,38 +159,25 @@ function callTipoCambio(tipo, moneda) {
 
             estado.textContent = "Consultando el tipo de cambio…";
 
-            obtenerConfiguracion().then(function (config) {
-
-                if (solicitud !== solicitudCambio) return;
-
-                if (!config.rapidApiConvertKey) {
-                    OnErrorTC("Falta configurar la clave de RapidAPI.");
-                    return;
-                }
-
-                $.ajax({
-                    url: "https://" + host + "/convert?from=CRC&to=USD&amount=1",
-                    method: "GET",
-                    dataType: "json",
-                    timeout: 12000,
-                    headers: {
-                        "X-RapidAPI-Key": config.rapidApiConvertKey,
-                        "X-RapidAPI-Host": host
-                    },
-                    success: function (data) {
-
-                        if (solicitud === solicitudCambio) {
-                            OnSuccessTC(data, tipo, moneda);
-                        }
-                    },
-                    error: function () {
-
-                        if (solicitud === solicitudCambio) {
-                            OnErrorTC("No se pudo consultar RapidAPI.");
-                        }
+            $.ajax({
+                url: "https://" + host + "/convert?from=CRC&to=USD&amount=1",
+                method: "GET",
+                dataType: "json",
+                timeout: 12000,
+                headers: {
+                    "X-RapidAPI-Key": apiConvertKey,
+                    "X-RapidAPI-Host": host
+                },
+                success: function (data) {
+                    if (solicitud === solicitudCambio) {
+                        OnSuccessTC(data, tipo, moneda);
                     }
-                });
-
+                },
+                error: function () {
+                    if (solicitud === solicitudCambio) {
+                        OnErrorTC("No se pudo consultar RapidAPI.");
+                    }
+                }
             });
 
             break;
@@ -203,6 +185,7 @@ function callTipoCambio(tipo, moneda) {
 
     return false;
 }
+
 
 function OnSuccessTC(data, tipo, moneda) {
 
